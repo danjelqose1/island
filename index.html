@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>ISLAND · Ionian Sea</title>
+    <script type="module" crossorigin src="./assets/index-CQTckC6Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-vle2tqjB.css">
+  </head>
+  <body>
+    <canvas id="world"></canvas>
+    <main id="menu">
+      <section id="home">
+        <div class="place">
+          <svg width="38" height="38" viewBox="-20 -20 40 40" fill="none" stroke="currentColor">
+            <circle r="14" />
+            <path d="M0-20 3-3 20 0 3 3 0 20 -3 3 -20 0 -3-3Z M-10-10 10 10 M-10 10 10-10" />
+            <path d="M0-20 3-3 0 0 -3-3Z" fill="currentColor" /></svg
+          >Ionian Sea
+        </div>
+        <h1>ISLAND</h1>
+        <div class="actions">
+          <button id="play" disabled>Loading coast</button>
+          <button id="settings" disabled>Settings</button>
+        </div>
+      </section>
+      <section id="options" hidden>
+        <h2>Settings</h2>
+        <label>Field of view<input id="fov" type="range" min="55" max="100" value="72" /></label>
+        <label>Mouse sensitivity<input id="sens" type="range" min="25" max="220" value="100" /></label>
+        <label>Head movement<input id="bob" type="checkbox" checked /></label>
+        <label
+          >Render scale<select id="scale">
+            <option value=".75">75%</option>
+            <option value="1" selected>100%</option>
+            <option value="1.35">135%</option>
+            <option value="1.75">175%</option>
+          </select></label
+        >
+        <label
+          >Vegetation<select id="density">
+            <option value=".55">Sparse</option>
+            <option value=".8">Medium</option>
+            <option value="1" selected>Dense</option>
+          </select></label
+        >
+        <label
+          >Shadow detail<select id="shadows">
+            <option value="1024">Medium</option>
+            <option value="2048" selected>High</option>
+            <option value="4096">Ultra</option>
+          </select></label
+        >
+        <label
+          >Day length<select id="length">
+            <option value="12">12 min</option>
+            <option selected value="48">48 min</option>
+            <option value="120">120 min</option>
+            <option value="1440">Real time</option>
+          </select></label
+        >
+        <label>Ambience<input type="range" id="volume" value="55" /></label>
+        <label>Footsteps<input type="range" id="steps" value="55" /></label>
+        <button id="back">← &nbsp; Back</button>
+      </section>
+      <div id="conditions">
+        <i></i><span id="spot"></span><span id="time"></span><span id="weather"></span>
+      </div>
+      <div id="help" hidden>
+        WASD &nbsp; Move　 Shift &nbsp; Run　 Space &nbsp; Jump / Rise　 Q &nbsp; Dive　 T &nbsp; Time　 V
+        &nbsp; Weather　 M &nbsp; Travel
+      </div>
+    </main>
+    <div id="hint"></div>
+    <pre id="stats" hidden></pre>
+  </body>
+</html>
