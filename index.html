@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="data:," />
     <title>ISLAND · Ionian Sea</title>
-    <script type="module" crossorigin src="./assets/index-CQTckC6Z.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-vle2tqjB.css">
+    <script type="module" crossorigin src="./assets/index-idyoTy6e.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bb5PPWy0.css">
   </head>
   <body>
     <canvas id="world"></canvas>
@@ -23,6 +23,7 @@
         <div class="actions">
           <button id="play" disabled>Loading coast</button>
           <button id="settings" disabled>Settings</button>
+          <button id="reset" hidden>New game</button>
         </div>
       </section>
       <section id="options" hidden>
@@ -68,10 +69,26 @@
         <i></i><span id="spot"></span><span id="time"></span><span id="weather"></span>
       </div>
       <div id="help" hidden>
-        WASD &nbsp; Move　 Shift &nbsp; Run　 Space &nbsp; Jump / Rise　 Q &nbsp; Dive　 T &nbsp; Time　 V
-        &nbsp; Weather　 M &nbsp; Travel
+        WASD &nbsp; Move　 Shift &nbsp; Run　 Space &nbsp; Jump / Rise　 Q &nbsp; Dive　 E &nbsp;
+        Interact　 Tab &nbsp; Pack　 C &nbsp; Craft　 B &nbsp; Build
       </div>
     </main>
+    <div id="hud" hidden>
+      <div id="edge"></div>
+      <div id="dot"></div>
+      <div id="prompt"></div>
+      <div id="status">
+        <div id="condition"></div>
+        <div id="vitals"></div>
+      </div>
+      <div id="equipment"></div>
+    </div>
+    <div id="ledger" hidden></div>
+    <div id="lost" hidden>
+      <div class="small">Ionian Sea</div>
+      <h2>You did not survive</h2>
+      <button id="restart">Start a new game →</button>
+    </div>
     <div id="hint"></div>
     <pre id="stats" hidden></pre>
   </body>
